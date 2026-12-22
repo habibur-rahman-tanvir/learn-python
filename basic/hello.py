@@ -1,6 +1,10 @@
 
-num = 6
+x = 5
+y = 3
 
-x = "WEEKEND!" if num > 5 else "Workday"
-
-print(x)
+print(x == y)
+print(x != y)
+print(x > y)
+print(x < y)
+print(x >= y)
+print(x <= y)
