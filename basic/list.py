@@ -1,11 +1,8 @@
-# mylist = ["apple", "ball", "cat", "dog"]
-# print(mylist)
+fruits = ["apple", "banana", "cherry", "kiwi", "mango"]
+newlist = []
 
-# mylist[1:3] = ["belon", "x","y"]
-# print(mylist)
+for x in fruits:
+  if "a" in x:
+    newlist.append(x)
 
-mylist = ["apple", "ball", "cat"]
-print(mylist)
-
-mylist.insert(2, "new")
-print(mylist)
+print(newlist)
