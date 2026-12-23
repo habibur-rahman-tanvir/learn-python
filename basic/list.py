@@ -1,9 +1,3 @@
-fruits = ["apple", "banana", "cherry", "kiwi", "mango"]
+list1 = ["a", "b", "c", "a", "a", "b"]
 
-newlist = [x for x in fruits if "a" in x]
-
-# for x in fruits:
-#   if "a" in x:
-#     newlist.append(x)
-
-print(newlist)
+print(list1.index("d"))
