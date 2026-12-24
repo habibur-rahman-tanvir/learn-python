@@ -1,3 +1,3 @@
-mytuple = ("apple", "banana", "cherry")
+thisset = ("apple", "banana", "cherry")
 
-print(mytuple)
+print(thisset)
